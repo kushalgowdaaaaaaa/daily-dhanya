@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)file:///C:/Users/danyd/OneDrive/Desktop/daily%20dhanya/index.html -->
+<html lang="en" class="scroll-smooth"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Dhān'ya - Wholesome Multigrain Blend</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles to match the PDF design */
+        body {
+            background-color: #FBF9F4;
+            color: #3D405B;
+            font-family: 'Inter', sans-serif;
+        }
+        .font-serif-display {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-primary { background-color: #3A5A40; }
+        .bg-secondary { background-color: #A3B18A; }
+        .bg-accent { background-color: #E57C23; }
+        .text-primary { color: #3A5A40; }
+        .text-secondary { color: #A3B18A; }
+        .text-accent { color: #E57C23; }
+        .border-accent { border-color: #E57C23; }
+
+        /* Animation for elements fading in on scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .step-circle {
+            background-color: #E57C23;
+            color: white;
+            border-radius: 50%;
+            width: 2rem;
+            height: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        /* Styles for the header on scroll */
+        #main-header {
+            transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        #main-header nav * {
+            transition: color 0.3s ease-in-out;
+        }
+        #main-header.scrolled {
+            background-color: white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+        #main-header.scrolled nav {
+            color: #3A5A40; /* This is your text-primary color */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <!-- I've updated the header to be 'fixed' and gave it an ID for the scroll script -->
+    <header id="main-header" class="fixed top-0 w-full z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center text-white">
+            <a href="#" class="flex items-center space-x-2">
+                 <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center text-white font-bold text-lg font-serif-display">D</div>
+                <span class="text-2xl font-bold font-serif-display">Daily Dhān'ya</span>
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#benefits" class="hover:text-accent transition duration-300 font-medium">Benefits</a>
+                <a href="#ingredients" class="hover:text-accent transition duration-300 font-medium">Ingredients</a>
+                <a href="#how-to-use" class="hover:text-accent transition duration-300 font-medium">How to Use</a>
+                <a href="#nutrition" class="hover:text-accent transition duration-300 font-medium">Nutrition</a>
+                <a href="#contact" class="hover:text-accent transition duration-300 font-medium">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-cover bg-center text-white min-h-screen flex items-center" style="background-image: url(&#39;img2.png&#39;);">
+            <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+            <div class="relative z-10 container mx-auto px-6">
+                <div class="md:w-2/3 lg:w-1/2 text-left reveal visible">
+                    <span class="inline-flex items-center gap-x-2 bg-black bg-opacity-40 text-sm font-semibold px-4 py-2 rounded-full mb-4">
+                        <svg class="w-4 h-4 text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                        100% Organic &amp; 42 Natural Ingredients
+                    </span>
+                    <h1 class="text-5xl md:text-7xl font-bold font-serif-display">Daily <span class="text-accent">Dhān'ya</span></h1>
+                    <h2 class="text-2xl md:text-3xl font-serif-display mt-2 mb-6 opacity-90">Wholesome Multigrain Blend</h2>
+                    <p class="text-lg max-w-xl">
+                        Grandma's Recipe - Start Every Day the Dhān'ya Way! Packed with protein, dietary fiber, and iron, each serving balances wholesome energy and natural taste, supporting family health and happiness.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Benefits Section -->
+        <section id="benefits" class="py-16 md:py-24 bg-green-50">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-12 font-serif-display reveal">Benefits of Daily Dhān'ya</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Benefit Card 1 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-3">Rich in Nutrients</h3>
+                        <p class="text-gray-600">Offers a range of health benefits due to its nutrient-rich ingredients, packed with protein, fibers &amp; essential minerals like iron, calcium &amp; magnesium.</p>
+                    </div>
+                    <!-- Benefit Card 2 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-3">Healthy Digestion</h3>
+                        <p class="text-gray-600">High fiber content promotes healthy digestion, prevents constipation &amp; supports gut health.</p>
+                    </div>
+                    <!-- Benefit Card 3 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-3">Boosts Immunity</h3>
+                        <p class="text-gray-600">Antioxidants support overall wellness &amp; boost immunity for better health.</p>
+                    </div>
+                     <!-- Benefit Card 4 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-3">Healthy Skin &amp; Hair</h3>
+                        <p class="text-gray-600">Maintains healthy skin &amp; hair with essential nutrients and natural minerals.</p>
+                    </div>
+                    <!-- Benefit Card 5 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-3">Blood Sugar Management</h3>
+                        <p class="text-gray-600">Low Glycemic Index helps in managing blood sugar &amp; cholesterol level.</p>
+                    </div>
+                    <!-- Benefit Card 6 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-3">Natural Energy</h3>
+                        <p class="text-gray-600">Provides sustained energy throughout the day with wholesome multigrain nutrition.</p>
+                    </div>
+                </div>
+                 <p class="mt-12 text-lg text-gray-700 reveal">Overall Daily Dhān'ya is a versatile &amp; wholesome addition to your diet tailored to your healthy goals.</p>
+            </div>
+        </section>
+        
+        <!-- Ingredients Section -->
+        <section id="ingredients" class="py-16 md:py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-serif-display reveal">42 Natural Ingredients</h2>
+                <p class="text-lg text-gray-600 mb-12 reveal">Grandma's Recipe - Carefully selected and processed to maintain natural goodness.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 text-left reveal">
+                    <div>
+                        <h4 class="font-bold text-lg text-accent mb-3">Grains &amp; Millets (9)</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>Ragi (Finger millet)</li><li>Navne (Foxtail millet)</li><li>Harka (Kodo millet)</li><li>Udalu (Barnyard millet)</li><li>Koralu (Sorghum)</li><li>Jowar millet</li><li>Saame (Little millet)</li><li>Bajra (Pearl millet)</li><li>Red Raw Rice</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-accent mb-3">Pulses &amp; Beans (16)</h4>
+                        <ul class="space-y-2 text-gray-700">
+                           <li>Green Gram</li><li>Rajma White</li><li>Rajma Red</li><li>Double Beans</li><li>Gram Dal</li><li>Black Gram</li><li>Arahu (Tilu/till)</li><li>Avare (Black-eyed Pea)</li><li>Chickpea</li><li>Masur Dal</li><li>Urad Dal</li><li>Chana Dal</li><li>Green Gram (Mung Dal)</li><li>Chickpea</li>
+                        </ul>
+                    </div>
+                     <div>
+                        <h4 class="font-bold text-lg text-accent mb-3">Seeds (6)</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>Sunflower Seeds</li><li>Chia Seeds</li><li>Muskmelon Seeds</li><li>Flax Seeds</li><li>Brown Cow Seeds</li><li>Pumpkin Seeds</li><li>Saboodana (Sago)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-accent mb-3">Nuts (4)</h4>
+                        <ul class="space-y-2 text-gray-700">
+                           <li>Peanuts</li><li>Walnut</li><li>Almond</li><li>Cashew</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg text-accent mb-3">Spices (7)</h4>
+                        <ul class="space-y-2 text-gray-700">
+                           <li>Cardamom</li><li>Fennel Seed</li><li>Cumin Seeds</li><li>Poppy Seeds</li><li>Methi (Fenugreek)</li><li>Pepper</li><li>Dry Ginger</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Use Section -->
+        <section id="how-to-use" class="py-16 md:py-24 bg-green-50">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-12 font-serif-display reveal">How to use Daily Dhān'ya</h2>
+                <p class="text-lg text-gray-600 mb-12 -mt-8 reveal">Versatile recipes for every health goal.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Recipe Card 1 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-4">Malt (Standard Use)</h3>
+                        <ul class="space-y-4 text-gray-700">
+                            <li class="flex items-start"><span class="step-circle mr-3">1</span> Mix 1 glass water with 2 tsp Dhān'ya powder in cup of 200 ml milk.</li>
+                            <li class="flex items-start"><span class="step-circle mr-3">2</span> Boil on low heat for 3 to 5 min.</li>
+                            <li class="flex items-start"><span class="step-circle mr-3">3</span> Add Jaggery/Sugar.</li>
+                            <li class="flex items-start"><span class="step-circle mr-3">4</span> Serve hot.</li>
+                        </ul>
+                    </div>
+                     <!-- Recipe Card 2 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-4">Smoothie (Weight Gain)</h3>
+                        <ul class="space-y-4 text-gray-700">
+                             <li class="flex items-start"><span class="step-circle mr-3">1</span> 1 cup full fat milk + 2 tbsp Dhān'ya powder + 1 ripped banana.</li>
+                             <li class="flex items-start"><span class="step-circle mr-3">2</span> 1 tbsp peanut butter + honey/dates syrup + dry fruits (optional).</li>
+                             <li class="flex items-start"><span class="step-circle mr-3">3</span> Blend all ingredients until smooth.</li>
+                             <li class="flex items-start"><span class="step-circle mr-3">4</span> Enjoy chilled for a quick, calorie dense snack.</li>
+                        </ul>
+                    </div>
+                     <!-- Recipe Card 3 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg text-left reveal">
+                        <h3 class="text-xl font-bold text-primary mb-4">Porridge (Weight Loss)</h3>
+                        <ul class="space-y-4 text-gray-700">
+                           <li class="flex items-start"><span class="step-circle mr-3">1</span> Mix 1 to 2 tbsp Dhān'ya powder in 1 glass of water (250ml) without lumps.</li>
+                           <li class="flex items-start"><span class="step-circle mr-3">2</span> Boil in low flame for 3-5 minutes, stirring until thick.</li>
+                           <li class="flex items-start"><span class="step-circle mr-3">3</span> Add a pinch of salt &amp; pepper (optional) + add boiled veggies of your choice.</li>
+                           <li class="flex items-start"><span class="step-circle mr-3">4</span> Stir and enjoy.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="py-20 bg-primary">
+            <div class="container mx-auto px-6 text-center reveal">
+                <h2 class="text-3xl font-bold text-white mb-4 font-serif-display">Ready to Start Your Healthy Journey?</h2>
+                <p class="text-lg text-green-200 mb-8">Experience the wholesome goodness of Daily Dhān'ya today!</p>
+                <a href="#contact" class="bg-accent text-white px-10 py-4 rounded-lg shadow-lg hover:bg-opacity-90 transition duration-300 text-lg font-semibold">
+                    Order Your Pack Now
+                </a>
+            </div>
+        </section>
+
+        <!-- Nutrition Section -->
+        <section id="nutrition" class="py-16 md:py-24">
+            <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6 font-serif-display">Nutritional Information</h2>
+                    <p class="text-lg text-gray-600 mb-8">Per 100gm serving - Packed with essential nutrients.</p>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="grid grid-cols-2 gap-4 text-gray-700">
+                            <div class="font-semibold">Energy</div><div class="text-right">346 kcal</div>
+                            <div class="font-semibold">Total Carbohydrates</div><div class="text-right">46 g</div>
+                            <div class="font-semibold">Protein</div><div class="text-right">17.0 g</div>
+                            <div class="font-semibold">Fiber</div><div class="text-right">11 g</div>
+                            <div class="font-semibold">Fats</div><div class="text-right">13 g</div>
+                            <div class="font-semibold">Added Sugar</div><div class="text-right">0 g</div>
+                            <div class="font-semibold">Iron</div><div class="text-right">6.4 mg</div>
+                            <div class="font-semibold">Calcium</div><div class="text-right">156 mg</div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="lg:w-1/2 reveal">
+                    <div class="bg-green-50 p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold text-primary mb-6 font-serif-display">Key Highlights</h3>
+                        <ul class="space-y-4 text-lg">
+                            <li class="flex items-center"><span class="text-accent mr-3">✔</span> High Protein: 17g per 100g</li>
+                            <li class="flex items-center"><span class="text-accent mr-3">✔</span> Rich in Fiber: 11g for healthy digestion</li>
+                            <li class="flex items-center"><span class="text-accent mr-3">✔</span> Zero Added Sugar: Naturally sweetened</li>
+                            <li class="flex items-center"><span class="text-accent mr-3">✔</span> Iron Rich: 6.4mg for healthy blood</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white mt-8 p-6 rounded-lg shadow-lg">
+                         <h3 class="text-2xl font-bold text-primary mb-4 font-serif-display">Product Details</h3>
+                         <div class="text-lg space-y-2 text-gray-700">
+                            <p><span class="font-semibold">MRP:</span> ₹220/-</p>
+                            <p><span class="font-semibold">Net Weight:</span> 250g</p>
+                            <p><span class="font-semibold">Best before</span> 9 months of packaging</p>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Order Section -->
+        <section id="contact" class="py-16 md:py-24 bg-primary">
+            <div class="container mx-auto px-6">
+                <div class="text-center text-white reveal mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold font-serif-display">Get Your Daily Dhān'ya</h2>
+                    <p class="text-lg mt-2 text-green-200">Start your journey to better health today</p>
+                    <div class="w-24 h-1 bg-green-300/50 mx-auto mt-4 rounded"></div>
+                </div>
+                <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+                    <!-- Contact Info -->
+                    <div class="lg:w-1/2 bg-green-700 p-8 rounded-lg shadow-lg text-white reveal">
+                        <h3 class="text-2xl font-bold mb-4 font-serif-display">Contact Information</h3>
+                        <p class="font-semibold text-lg">DJ'S KITCHEN</p>
+                        <p class="mb-4 text-green-200">#21822, 4th Cross, Ragavedra Main Rd, Peenya Industrial 2nd Stage Phase IV, Peenya, Bengaluru, Karnataka 560058</p>
+                        <h4 class="text-xl font-bold mt-6 mb-2">Contact</h4>
+                        <div class="flex items-center mb-2">
+                             <svg class="w-5 h-5 mr-3 text-green-300" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                             <p>To re-order please contact: 8150834242</p>
+                        </div>
+                         <div class="flex items-center mb-6">
+                            <svg class="w-5 h-5 mr-3 text-green-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"></path>
+                            </svg>
+                            <p>Follow us: <a href="https://www.instagram.com/daily_dhaanya" target="_blank" rel="noopener noreferrer" class="hover:underline text-green-300">@daily_dhaanya</a></p>
+                        </div>
+
+                         <h4 class="text-xl font-bold mb-2">License</h4>
+                        <p class="mb-4 text-green-200">Lic. No: 21225008002822 (FSSAI)</p>
+                        
+                        <div class="flex items-center space-x-3 mt-6">
+                            <svg class="w-8 h-8 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <p>100% Recyclable Packaging</p>
+                        </div>
+                    </div>
+                    <!-- Order Card -->
+                    <div class="lg:w-1/2 bg-white p-8 rounded-lg shadow-2xl reveal">
+                        <h3 class="text-2xl text-left font-bold text-primary mb-6 font-serif-display">Order Now</h3>
+                        
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                           <div class="flex justify-between items-center">
+                                <p class="text-lg font-semibold text-primary">Daily Dhān'ya - 250g</p>
+                                <p class="text-2xl font-bold text-accent">₹220/-</p>
+                           </div>
+                           <ul class="space-y-2 mt-4 text-gray-600">
+                             <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> 42 Natural Ingredients</li>
+                             <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> 100% Organic &amp; Chemical Free</li>
+                             <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Rich in Protein, Fiber &amp; Minerals</li>
+                             <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> 9 Months Shelf Life</li>
+                            </ul>
+                        </div>
+                        
+                        <a href="tel:8150834242" class="mt-6 w-full text-center block bg-primary text-white px-8 py-4 rounded-lg shadow-lg hover:bg-green-800 transition duration-300 text-lg font-semibold">
+                           Call to Order: 8150834242
+                        </a>
+                        <p class="text-center text-sm text-gray-500 mt-4">Free delivery available in Bengaluru area. For other locations shipping charges may apply.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Certifications -->
+        <footer class="bg-primary pt-16 pb-8">
+            <div class="container mx-auto px-6 text-center text-white reveal">
+                 <h2 class="text-2xl md:text-3xl font-bold mb-10 font-serif-display">Our Certifications &amp; Quality Assurance</h2>
+                 <div class="flex justify-center items-center space-x-8 md:space-x-16">
+                     <div class="text-center">
+                         <div class="bg-white/20 h-20 w-20 rounded-full mx-auto mb-2 flex items-center justify-center text-3xl">🌿</div>
+                         <p>Natural</p>
+                     </div>
+                     <div class="text-center">
+                         <div class="bg-white/20 h-20 w-20 rounded-full mx-auto mb-2 flex items-center justify-center text-3xl">🍃</div>
+                         <p>No Additives</p>
+                     </div>
+                     <div class="text-center">
+                          <div class="bg-white/20 h-20 w-20 rounded-full mx-auto mb-2 flex items-center justify-center text-3xl">🚫</div>
+                         <p>No Added Sugar</p>
+                     </div>
+                     <div class="text-center">
+                          <div class="bg-white/20 h-20 w-20 rounded-full mx-auto mb-2 flex items-center justify-center text-3xl">✅</div>
+                         <p>FSSAI Licensed</p>
+                     </div>
+                 </div>
+                 <div class="border-t border-green-300/30 mt-12 pt-6 text-green-300/80 text-sm">
+                     <p>© 2024 Daily Dhān'ya by DJ'S KITCHEN. All Rights Reserved.</p>
+                 </div>
+            </div>
+        </footer>
+    </main>
+    
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const revealElements = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Optional: unobserve after revealing to save resources
+                    // observer.unobserve(entry.target); 
+                }
+            });
+        }, {
+            threshold: 0.1 // Trigger when 10% of the element is visible
+        });
+        revealElements.forEach(el => {
+            observer.observe(el);
+        });
+
+        // **NEW** Script for header change on scroll
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', function() {
+            // Add 'scrolled' class when page is scrolled more than 50px
+            if (window.scrollY > 50) { 
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+</body></html>
